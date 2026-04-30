@@ -1,12 +1,6 @@
----
-editor_options: 
-  markdown: 
-    wrap: 72
----
-
 # Welcome to The Bucket! 🪣 ✨
 
-*Your friend group's events, \~ organized \~*
+_Your friend group's events, \~ organized \~_
 
 ### **A final project for DSGN 241: Wireframing and App Design Basics**
 
@@ -20,48 +14,48 @@ to a clickable prototype!
 
 Imagine this:
 
--   You're in a busy friend group that constantly plans activities.
-    Everyone loves suggesting different events that everyone else would
-    *ideally* like to go to — but that's not always feasible. Someone's
-    got a class at that time, or someone else is stuck in a club
-    meeting.
+- You're in a busy friend group that constantly plans activities.
+  Everyone loves suggesting different events that everyone else would
+  _ideally_ like to go to — but that's not always feasible. Someone's
+  got a class at that time, or someone else is stuck in a club
+  meeting.
 
--   Right now, you're all using a shared Google Calendar — and not the
-    kind with the RSVP events. It's the kind where one person puts down
-    something, and everyone just edits the description of the event like
-    a text chain, confirming whether they'll go. This is easier than
-    liking a text message to RSVP in the group chat, because that
-    message gets lost amid your other texts. But it's still a bit of an
-    inconvenient situation.
+- Right now, you're all using a shared Google Calendar — and not the
+  kind with the RSVP events. It's the kind where one person puts down
+  something, and everyone just edits the description of the event like
+  a text chain, confirming whether they'll go. This is easier than
+  liking a text message to RSVP in the group chat, because that
+  message gets lost amid your other texts. But it's still a bit of an
+  inconvenient situation.
 
 The Bucket aims to solve this:
 
--   The Bucket is the go-to place for event planning with your friend
-    group.
--   It’s a shared social calendar like Google Calendar, but tracks who
-    will be attending. With dual views — calendar and list, it’s an
-    aesthetic way for your friend group to stay organized.
--   You and your friends make the friend group. Everyone can Add events
-    to Proposed. If you thumbs up the event, you're RSVP-ing. This moves
-    the event to your personal Events page, and your profile pic will
-    now show up at the bottom of the event, telling your friends that
-    you're going.
+- The Bucket is the go-to place for event planning with your friend
+  group.
+- It’s a shared social calendar like Google Calendar, but tracks who
+  will be attending. With dual views — calendar and list, it’s an
+  aesthetic way for your friend group to stay organized.
+- You and your friends make the friend group. Everyone can Add events
+  to Proposed. If you thumbs up the event, you're RSVP-ing. This moves
+  the event to your personal Events page, and your profile pic will
+  now show up at the bottom of the event, telling your friends that
+  you're going.
 
 Tools used to create The Bucket:
 
--   Figma — For outlining ideas and designing wireframes by hand (65% of
-    the time)
--   Figma Make — For outsourcing the engineering that I could do but
-    haven't done yet, due to the necessity of creating a rapid prototype
-    within the 5 week timeline of this class (10% of the time)
--   The Internet — For inspiration, for the photos on Unsplash, and for
-    cat memes (10% of the time)
--   Claude Design — To make the prototype uploaded to this GitHub,
-    because it performed better than Figma Make and Loveable (10% of the
-    time)
--   Supabase — To connect a database to the initial prototype (5% of the
-    time)
--   My brain — Of course (100% of the time)
+- Figma — For outlining ideas and designing wireframes by hand (65% of
+  the time)
+- Figma Make — For outsourcing the engineering that I could do but
+  haven't done yet, due to the necessity of creating a rapid prototype
+  within the 5 week timeline of this class (10% of the time)
+- The Internet — For inspiration, for the photos on Unsplash, and for
+  cat memes (10% of the time)
+- Claude Design — To make the prototype uploaded to this GitHub,
+  because it performed better than Figma Make and Loveable (10% of the
+  time)
+- Supabase — To connect a database to the initial prototype (5% of the
+  time)
+- My brain — Of course (100% of the time)
 
 **A timeline of The Bucket's creation:**
 
@@ -69,48 +63,47 @@ Week 1: Class introduction and test out Figma Make
 
 Week 2: Conceptualize and create a rough prototype of a list-based app
 
--   Prototype — Create app objectives \> Use Gemini to conceptualize a
-    prompt \> Use Figma Make to make a prototype
+- Prototype — Create app objectives \> Use Gemini to conceptualize a
+  prompt \> Use Figma Make to make a prototype
 
--   Database — Use Supabase to connect a database to the prototype
+- Database — Use Supabase to connect a database to the prototype
 
--   Design Inspiration — Gather design inspiration and analyze why it
-    works the way it works
+- Design Inspiration — Gather design inspiration and analyze why it
+  works the way it works
 
--   Design System — 2 font pairings + Color palette with 4 to 5
-    complimentary colors
+- Design System — 2 font pairings + Color palette with 4 to 5
+  complimentary colors
 
 Week 3: Design sprint
 
--   List Component — Usie a color palette and font pairing from Week 2
-    \> Create four different versions of the same list component (no AI)
+- List Component — Usie a color palette and font pairing from Week 2
+  \> Create four different versions of the same list component (no AI)
 
--   First Prototypes — Chose a list component and prototype the list
-    part of the list-based app in Figma (no AI)
+- First Prototypes — Chose a list component and prototype the list
+  part of the list-based app in Figma (no AI)
 
--   Crazy 4s (8s) — Take the Figma wireframe and generate 3 variations
-    of the same screen, noting design changes and reasoning (no AI)
+- Crazy 4s (8s) — Take the Figma wireframe and generate 3 variations
+  of the same screen, noting design changes and reasoning (no AI)
 
 Week 4: Clickable prototype and user flow
 
--   Design Inspiration — Gather design inspiration for similar apps and
-    analyze why they work the way they work
+- Design Inspiration — Gather design inspiration for similar apps and
+  analyze why they work the way they work
 
--   User Flow — Take the screen that's been iterated on over the last
-    few weeks \> Complete the surrounding screens (no AI)
+- User Flow — Take the screen that's been iterated on over the last
+  few weeks \> Complete the surrounding screens (no AI)
+  - Ensure it has 3 to 5 screens that represent the primary features
+    and flow of the app
 
-    -   Ensure it has 3 to 5 screens that represent the primary features
-        and flow of the app
+  - Remember CRUD!
 
-    -   Remember CRUD!
+  - Make it a clickable prototype
 
-    -   Make it a clickable prototype
+  - Aim for consistent and clear actions
 
-    -   Aim for consistent and clear actions
-
-    -   Use actual images and replace placeholder text with some example
-        text to ensure the sizing is right; and ensure enough space for
-        long sentences
+  - Use actual images and replace placeholder text with some example
+    text to ensure the sizing is right; and ensure enough space for
+    long sentences
 
 Week 5: Repeat Week 2, but do it better, drawing upon what we’ve learned
 throughout the course.
